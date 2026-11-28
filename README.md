@@ -1,4 +1,4 @@
-<h2 align="left">I am focused on creating engaging and immersive solutions with a strong passion for game development. Specializing in Unity and C#, I design and build interactive experiences, particularly in virtual and augmented reality. My creativity and technical skills blend seamlessly, allowing me to craft impactful and engaging applications. Alongside my expertise in Unity, I also work with C++ and .NET technologies, including ASP.NET, to develop efficient and scalable software solutions. I am eager to learn, innovate, and tackle challenges, always striving to connect cutting-edge technology with exceptional user experiences.</h2>
+<h2 align="left">Passionate Unity Game Developer with experience in game development. Worked on UAV/GCS projects, AR/VR solutions, and real-time simulations involving hardware integration and optimization. Adaptable, solution-oriented, and eager to deliver innovative gaming solutions</h2>
 
 ###
 
