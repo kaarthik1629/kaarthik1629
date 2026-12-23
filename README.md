@@ -71,7 +71,6 @@ Unity Game Developer from Chennai building games, immersive VR experiences and r
 <img src="https://github-readme-stats.vercel.app/api?username=kaarthik1629&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub stats"/>
 <img src="https://streak-stats.demolab.com?user=kaarthik1629&theme=tokyonight&hide_border=true&border_radius=5" height="165" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kaarthik1629&theme=tokyo-night&hide_border=true&area=true" width="96%" alt="Contribution activity graph"/>
 
 </div>
 
