@@ -49,7 +49,7 @@
 ###
 
 <div align="center">
-  <a href="https://kaarthik1629.github.io/" target="_blank" style="text-decoration: none; font-size: 24px; color: #0077B5; font-weight: bold; background-color: #f0f8ff; padding: 10px 20px; border-radius: 5px;">
+  <a href="https://muse.ai/s/kaarthik-portfolio-pz7395xbsxdxkj/O8y3LZAOZeLO30pmJl3ovjUszKvG6wS8VRzj-BGa5h8" target="_blank" style="text-decoration: none; font-size: 24px; color: #0077B5; font-weight: bold; background-color: #f0f8ff; padding: 10px 20px; border-radius: 5px;">
     Click Here to View My Portfolio
   </a>
 </div>
