@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://muse.ai/s/kaarthik-portfolio-pz7395xbsxdxkj/O8y3LZAOZeLO30pmJl3ovjUszKvG6wS8VRzj-BGa5h8" target="_blank"><img src="https://img.shields.io/badge/🕹️_ENTER_MY_3D_PORTFOLIO-1b9aaa?style=for-the-badge" height="42" alt="Enter my 3D portfolio"/></a>
+<a href="https://kaarthik1629.github.io/" target="_blank"><img src="https://img.shields.io/badge/🕹️_ENTER_MY_3D_PORTFOLIO-1b9aaa?style=for-the-badge" height="42" alt="Enter my 3D portfolio"/></a>
 <a href="https://www.linkedin.com/in/kaarthik-a-r-108705327" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="42" alt="LinkedIn"/></a>
 <a href="https://www.youtube.com/@Kaarthik-DevOp" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="42" alt="YouTube"/></a>
 <a href="mailto:kaarthikdesigner1@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="42" alt="Gmail"/></a>
@@ -142,7 +142,7 @@ CBT-therapy VR for Quest / Rift / Vive — emotion environments, guided breathin
 
 ### 🕹️ Press Start
 
-<a href="https://muse.ai/s/kaarthik-portfolio-pz7395xbsxdxkj/O8y3LZAOZeLO30pmJl3ovjUszKvG6wS8VRzj-BGa5h8"><img src="https://img.shields.io/badge/Explore_the_Interactive_Portfolio-1b9aaa?style=for-the-badge" height="40" alt="Explore portfolio"/></a>
+<a href="https://kaarthik1629.github.io/"><img src="https://img.shields.io/badge/Explore_the_Interactive_Portfolio-1b9aaa?style=for-the-badge" height="40" alt="Explore portfolio"/></a>
 
 **Open to Unity / AR-VR / Simulation roles — let's build something immersive.**
 
